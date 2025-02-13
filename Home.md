@@ -19,8 +19,17 @@ Willems | jwillems202415 | [Lien US] | [Lien US]
 ## Technologies choisies
 
 * Backend : 
-* Frontend : 
-* ... 
+Node.js + TypeScript : Événementiel et non bloquant : idéal pour la communication temps réel (style WhatsApp).
+Typage statique : réduit les erreurs et facilite la maintenance.
+Écosystème riche : nombreuses bibliothèques pour la messagerie et les WebSockets.
+
+* Frontend :
+React + TypeScript : Composants réutilisables : structure claire pour construire des interfaces interactives.
+Typage statique : cohérence avec le back-end, moins de bugs.
+Popularité : grosse communauté, tutoriels et soutien technique facilement accessibles.
+
+* Base de données :
+MongoDB : Elle offre une grande flexibilité pour stocker des données non structurées, gère facilement de gros volumes et s’intègre très bien avec Node.js et TypeScript.
 
 ## Site du projet
 
