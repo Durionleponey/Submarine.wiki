@@ -1,19 +1,20 @@
-# Dev Web - Groupe [05] - Projet [Submarine]
+# Dev Web - Groupe 05 - Projet Submarine
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
+Brico | Bommer5 | [Lien US] | [Lien US] 
+Clarembaux | Durionleponey | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
-[Willems] | [jwillems202415] | [Lien US] | [Lien US] 
+Willems | jwillems202415 | [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+[Résumé du projet : Création d'une application de messagerie instantanée axée sur la protection de la vie privée. Inspirée de WhatsApp, elle offrira des fonctionnalités avancées telles que des messages éphémères, un bouton de suppression d'urgence et un chiffrement. Destinée aux utilisateurs recherchant une communication sécurisée et confidentielle.
+
+, avec 1-3 maquettes principales pour illustrer.]
 
 ## Technologies choisies
 
