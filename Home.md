@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
 Brico | Bommer5 | [Lien US] | [Lien US] 
 Clarembaux | Durionleponey | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
+Henrard | Salfahin | [Lien US] | [Lien US] 
 Willems | jwillems202415 | [Lien US] | [Lien US] 
 
 
