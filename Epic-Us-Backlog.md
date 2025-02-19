@@ -9,19 +9,87 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
+## Administrateur
+- Gère la plateforme (création/suppression de comptes, résolution de problèmes, supervision de la sécurité)  
+- Accède à une interface d’administration dédiée
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+## Utilisateur standard
+- S’inscrit de manière anonyme et sécurisée  
+- Échange des messages instantanés avec les autres utilisateurs  
+- Peut activer la destruction automatique ou manuelle des messages
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+## Utilisateur VIP
+- Accède aux mêmes fonctions que l’utilisateur standard, avec des avantages supplémentaires (options de personnalisation & outils avancés) 
 
-# 2. EPICs
+## Visiteur (non inscrit)
+- Découvre l’application (landing page, informations sur la sécurité, fonctionnalités de démo)  
+- Ne peut pas accéder aux discussions avant la création d’un compte
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
-# 3. User Stories
+# 2. EPICs & 3. User Stories
+
+
+# EPIC 1 : Gestion des comptes et sécurité
+
+- **Objectif** : Permettre l’inscription, l’authentification anonyme et la gestion sécurisée des comptes.
+
+### User Stories
+1. **US1**  
+   En tant que *futur utilisateur*, je souhaite **créer un compte chiffré** afin de m’inscrire de manière anonyme.
+2. **US2**  
+   En tant que *membre*, je souhaite **gérer mon pseudo et mon avatar** afin de personnaliser mon profil.
+3. **US3**  
+   En tant que *membre*, je souhaite **réinitialiser mon compte de façon sécurisée** afin de retrouver l’accès en cas d’oubli de mot de passe.
+
+---
+
+# EPIC 2 : Messagerie instantanée
+
+- **Objectif** : Offrir un chat en temps réel avec envoi de textes, images, etc.
+
+### User Stories
+1. **US4**  
+   En tant que *membre*, je souhaite **envoyer et recevoir des messages instantanés** afin de communiquer en temps réel.
+2. **US5**  
+   En tant que *membre*, je souhaite **joindre des fichiers (photos, vidéos, documents)** afin de partager divers contenus.
+3. **US6**  
+   En tant que *membre*, je souhaite **recevoir des notifications** afin d’être averti des nouveaux messages.
+4. **US7**  
+   En tant que *membre*, je souhaite **voir le statut (lu / non lu) de mes messages** afin de savoir si mes correspondants ont reçu et lu mon message.
+
+---
+
+# EPIC 3 : Destruction automatique des messages
+
+- **Objectif** : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
+
+### User Stories
+1. **US8**  
+   En tant que *membre*, je souhaite **définir un délai d’expiration** pour chaque message afin de protéger ma vie privée.
+2. **US9**  
+   En tant que *membre*, je souhaite **détruire manuellement un message** afin de l’effacer immédiatement de la conversation.
+3. **US10**  
+   En tant que *membre*, je souhaite **confirmer la destruction d’un message** afin d’éviter une suppression involontaire.
+4. **US11**  
+   En tant que *membre*, je souhaite **limiter ou supprimer l’historique** afin que les messages n’apparaissent plus après leur destruction.
+
+---
+
+# EPIC 4 : Interface & expérience utilisateur
+
+- **Objectif** : Proposer une interface claire et personnalisable, adaptée à un usage mobile.
+
+### User Stories
+1. **US12**  
+   En tant que *membre*, je souhaite **basculer entre un thème clair et un thème sombre** afin d’ajuster l’affichage à mes préférences.
+2. **US13**  
+   En tant que *membre*, je souhaite **naviguer facilement** (menus, onglets, etc.) afin d’accéder rapidement aux principales fonctionnalités.
+3. **US14**  
+   En tant que *membre*, je souhaite **personnaliser le site (& l’application)** (sons, couleur, etc.) afin de l’adapter à mes besoins.
+4. **US15**  
+   En tant que *membre*, je souhaite **configurer l’accessibilité** (taille de police, contraste) afin de faciliter l’usage pour tous.
+
+
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
