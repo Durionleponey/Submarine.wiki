@@ -33,6 +33,8 @@
 
 - **Objectif** : Permettre l’inscription, l’authentification anonyme et la gestion sécurisée des comptes.
 
+Sous cet EPIC tombe toute fonctionnalité relative à la gestion des comptes utilisateurs ainsi qu'à leur sécurisation.
+
 ### User Stories
 1. **US1**  
    En tant que *futur utilisateur*, je souhaite **créer un compte chiffré** afin de m’inscrire de manière anonyme.
@@ -46,6 +48,10 @@
 # EPIC 2 : Messagerie instantanée
 
 - **Objectif** : Offrir un chat en temps réel avec envoi de textes, images, etc.
+
+Cet EPIC englobe toute fonctionnalité relative au service de messagerie instantanée. Par cela il est sous-entendu toute fonctionnalité qui implique la livraison/la transmission/l'envoi d'un message, qu'importe con contenu, à tout destinataire faisant partie d'une messagerie.
+
+Attention, ce qu'il advient d'un message après sa transmission initiale ne tombe pas sous cette catégorie.
 
 ### User Stories
 1. **US4**  
@@ -71,9 +77,17 @@
 
 ---
 
-# EPIC 3 : Destruction automatique des messages
+# EPIC 3 : Gestion des messages
 
 - **Objectif** : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
+
+Cet EPIC regroupe toute fonctionnalité qui implique la gestion/l'organisation des messages une fois leur transmission/envoi initial(e) effectué(e). Par cela il est entendu : Un message est envoyé. Qu'en advient-il désormais ? Sera-t-il supprimé ? Conservé ? Partagé sur une autre messagerie ?
+
+Les fonctionnalités de cet EPIC impactent tous les tiers intervenant par une messagerie. Exemple : Suppression, altération d'un message.
+
+La façon dont on est présenté un message (couleur, mise en forme...) ne tombe pas sous cette catégorie puisqu'une fonctionnalité altérant cette présentation serait purement superficielle et n'impacterait qu'un seul tier d'une messagerie.
+
+Quelques exemples de fonctionnalités tombant sous cette catégorie seraient : La police d'écriture du message, sa syntaxe, sa couleur, etc.
 
 ### User Stories
 1. **US14**  
@@ -90,6 +104,12 @@
 # EPIC 4 : Interface & expérience utilisateur
 
 - **Objectif** : Proposer une interface claire et personnalisable, adaptée à un usage mobile.
+
+Cet EPIC concerne toute fonctionnalité concernant l'interface et l'expérience utilisateur du client de l'utilisateur (client signifiant ici l'application/le terminal de l'utilisateur).
+
+Attention, cette catégorie ne peut en aucun cas impacter la gestion des messages. Elle ne peut qu'altérer leur présentation.
+
+Une fonctionnalité de cette catégorie ne concerne qu'UN SEUL tier concerné par une messagerie et serait dans la plupart des cas purement superficielle.
 
 ### User Stories
 1. **US18**  
