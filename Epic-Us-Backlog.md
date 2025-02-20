@@ -92,11 +92,11 @@
 ### User Stories
 1. **US17**  
    En tant que *membre*, je souhaite **basculer entre un thème clair et un thème sombre** afin d’ajuster l’affichage à mes préférences.
-2. **US17**  
+2. **US18**  
    En tant que *membre*, je souhaite **naviguer facilement** (menus, onglets, etc.) afin d’accéder rapidement aux principales fonctionnalités.
-3. **US18**  
+3. **US19**  
    En tant que *membre*, je souhaite **personnaliser le site (& l’application)** (sons, couleur, etc.) afin de l’adapter à mes besoins.
-4. **US19**  
+4. **US20**  
    En tant que *membre*, je souhaite **configurer l’accessibilité** (taille de police, contraste) afin de faciliter l’usage pour tous.
 
 
