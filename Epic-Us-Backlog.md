@@ -52,15 +52,15 @@
    En tant que *membre*, je souhaite **envoyer** afin de communiquer en temps réel.
 2. **US5**  
    En tant que *membre*, je souhaite **recevoir des messages instantanés** afin de communiquer en temps réel.
-3. **US6** 
+3. **US6**   
    En tant que *membre*, je souhaite **joindre des fichiers (photos, vidéos, documents)** afin de partager divers contenus. 
 4. **US7**  
    En tant que *membre*, je souhaite **envoyer des messages de type GIF** afin de personnaliser mes interactions avec mon interlocuteur
-5. **US8** 
+5. **US8**   
    En tant que *membre*, je souhaite **envoyer du code** afin de pouvoir partager mon travail de manière claire
-6. **US9** 
+6. **US9**   
    En tant que *membre*, je souhaite **recevoir des notifications** afin d’être averti des nouveaux messages.
-7. **US10** 
+7. **US10**   
    En tant que *membre*, je souhaite **voir le statut (lu / non lu) de mes messages** afin de savoir si mes correspondants ont reçu et lu mon message.
 
 ---
