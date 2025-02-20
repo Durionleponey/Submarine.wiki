@@ -66,6 +66,8 @@
    En tant que *membre*, je souhaite **recevoir des notifications** afin d’être averti des nouveaux messages.
 9. **US12**   
    En tant que *membre*, je souhaite **voir le statut (lu / non lu) de mes messages** afin de savoir si mes correspondants ont reçu et lu mon message.
+10. **US13**  
+   En tant que *membre*, je souhaite **avoir la dates et l'heure des messages** afin de d'avoir un bon suivis temporel des conversations
 
 ---
 
@@ -74,13 +76,13 @@
 - **Objectif** : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
 
 ### User Stories
-1. **US13**  
+1. **US14**  
    En tant que *membre*, je souhaite **définir un délai d’expiration** pour chaque message afin de protéger ma vie privée.
-2. **US14**  
+2. **US15**  
    En tant que *membre*, je souhaite **détruire manuellement un message** afin de l’effacer immédiatement de la conversation.
-3. **US15**  
+3. **US16**  
    En tant que *membre*, je souhaite **confirmer la destruction d’un message** afin d’éviter une suppression involontaire.
-4. **US16**  
+4. **US17**  
    En tant que *membre*, je souhaite **limiter ou supprimer l’historique** afin que les messages n’apparaissent plus après leur destruction.
 
 ---
@@ -90,14 +92,22 @@
 - **Objectif** : Proposer une interface claire et personnalisable, adaptée à un usage mobile.
 
 ### User Stories
-1. **US17**  
+1. **US18**  
    En tant que *membre*, je souhaite **basculer entre un thème clair et un thème sombre** afin d’ajuster l’affichage à mes préférences.
-2. **US18**  
+2. **US19**  
    En tant que *membre*, je souhaite **naviguer facilement** (menus, onglets, etc.) afin d’accéder rapidement aux principales fonctionnalités.
-3. **US19**  
+3. **US20**  
    En tant que *membre*, je souhaite **personnaliser le site (& l’application)** (sons, couleur, etc.) afin de l’adapter à mes besoins.
-4. **US20**  
+4. **US21**  
    En tant que *membre*, je souhaite **configurer l’accessibilité** (taille de police, contraste) afin de faciliter l’usage pour tous.
+5. **US22**  
+   En tant que *membre*, je souhaite **pouvoir rechercher des messages** afin de faciliter la prise en main de l'application.
+6. **US23**  
+   En tant que *membre*, je souhaite **pouvoir rechercher des conversations** afin de faciliter la prise en main de l'application.
+7. **US24**  
+   En tant que *membre*, je souhaite **pouvoir rechercher des utilisateurs** afin de faciliter la prise en main de l'application.
+8. **US25**  
+   En tant que *membre*, je souhaite **avoir une prévisualisation de mes dernières conversations** afin de naviguer efficacement entre plusieurs conversations.
 
 
 
