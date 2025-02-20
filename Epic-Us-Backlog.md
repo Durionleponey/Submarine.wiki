@@ -51,6 +51,8 @@ Sous cet EPIC tombe toute fonctionnalité relative à la gestion des comptes uti
 
 Cet EPIC englobe toute fonctionnalité relative au service de messagerie instantanée. Par cela il est sous-entendu toute fonctionnalité qui implique la livraison/la transmission/l'envoi d'un message, qu'importe con contenu, à tout destinataire faisant partie d'une messagerie.
 
+Concernant les métadonnées d'un message, si elles ne sont pas modifiables et permanentes (comme un horodatage, par exemple), la fonctionnalité concernant ces métadonnées permanentes tombe sous cet EPIC.
+
 Attention, ce qu'il advient d'un message après sa transmission initiale ne tombe pas sous cette catégorie.
 
 ### User Stories
@@ -88,6 +90,8 @@ Les fonctionnalités de cet EPIC impactent tous les tiers intervenant par une me
 La façon dont on est présenté un message (couleur, mise en forme...) ne tombe pas sous cette catégorie puisqu'une fonctionnalité altérant cette présentation serait purement superficielle et n'impacterait qu'un seul tier d'une messagerie.
 
 Quelques exemples de fonctionnalités tombant sous cette catégorie seraient : La police d'écriture du message, sa syntaxe, sa couleur, etc.
+
+Concernant les métadonnées d'un message, toute métadonnée susceptible de modification (comme un statut de lecture, par exemple) tombe sous cette catégorie étant donnée que celle-ci servirait à la gestion des messages.
 
 ### User Stories
 1. **US14**  
