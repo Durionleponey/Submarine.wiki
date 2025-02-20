@@ -49,11 +49,7 @@ Sous cet EPIC tombe toute fonctionnalité relative à la gestion des comptes uti
 
 - **Objectif** : Offrir un chat en temps réel avec envoi de textes, images, etc.
 
-Cet EPIC englobe toute fonctionnalité relative au service de messagerie instantanée. Par cela il est sous-entendu toute fonctionnalité qui implique la livraison/la transmission/l'envoi d'un message, qu'importe con contenu, à tout destinataire faisant partie d'une messagerie.
-
-Concernant les métadonnées d'un message, si elles ne sont pas modifiables et permanentes (comme un horodatage, par exemple), la fonctionnalité concernant ces métadonnées permanentes tombe sous cet EPIC.
-
-Attention, ce qu'il advient d'un message après sa transmission initiale ne tombe pas sous cette catégorie.
+Sous cet EPIC tombe toute fonctionnalité concernant le service de messagerie.
 
 ### User Stories
 1. **US4**  
@@ -83,15 +79,7 @@ Attention, ce qu'il advient d'un message après sa transmission initiale ne tomb
 
 - **Objectif** : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
 
-Cet EPIC regroupe toute fonctionnalité qui implique la gestion/l'organisation des messages une fois leur transmission/envoi initial(e) effectué(e). Par cela il est entendu : Un message est envoyé. Qu'en advient-il désormais ? Sera-t-il supprimé ? Conservé ? Partagé sur une autre messagerie ?
-
-Les fonctionnalités de cet EPIC impactent tous les tiers intervenant par une messagerie. Exemple : Suppression, altération d'un message.
-
-La façon dont on est présenté un message (couleur, mise en forme...) ne tombe pas sous cette catégorie puisqu'une fonctionnalité altérant cette présentation serait purement superficielle et n'impacterait qu'un seul tier d'une messagerie.
-
-Quelques exemples de fonctionnalités tombant sous cette catégorie seraient : La police d'écriture du message, sa syntaxe, sa couleur, etc.
-
-Concernant les métadonnées d'un message, toute métadonnée susceptible de modification (comme un statut de lecture, par exemple) tombe sous cette catégorie étant donnée que celle-ci servirait à la gestion des messages.
+Cet EPIC regroupe toute fonctionnalité 
 
 ### User Stories
 1. **US14**  
@@ -105,15 +93,11 @@ Concernant les métadonnées d'un message, toute métadonnée susceptible de mod
 
 ---
 
-# EPIC 4 : Interface & expérience utilisateur
+# EPIC 4 : UX et UI
 
 - **Objectif** : Proposer une interface claire et personnalisable, adaptée à un usage mobile.
 
-Cet EPIC concerne toute fonctionnalité concernant l'interface et l'expérience utilisateur du client de l'utilisateur (client signifiant ici l'application/le terminal de l'utilisateur).
-
-Attention, cette catégorie ne peut en aucun cas impacter la gestion des messages. Elle ne peut qu'altérer leur présentation.
-
-Une fonctionnalité de cette catégorie ne concerne qu'UN SEUL tier concerné par une messagerie et serait dans la plupart des cas purement superficielle.
+Cet EPIC concerne toute fonctionnalité concernant la navigation de l'interface, l'expérience utilisateur du client Submarine (client signifiant ici l'application/le terminal de l'utilisateur) ainsi que son design (palette de couleurs, icônes etc.).
 
 ### User Stories
 1. **US18**  
