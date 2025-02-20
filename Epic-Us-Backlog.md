@@ -95,7 +95,7 @@
 1. **US18**  
    En tant que *membre*, je souhaite **basculer entre un thème clair et un thème sombre** afin d’ajuster l’affichage à mes préférences.
 2. **US19**  
-   En tant que *membre*, je souhaite **naviguer facilement** (menus, onglets, etc.) afin d’accéder rapidement aux principales fonctionnalités.
+   En tant que *membre*, je souhaite **des menus intuitifs** afin d’accéder rapidement aux principales fonctionnalités.
 3. **US20**  
    En tant que *membre*, je souhaite **personnaliser le site (& l’application)** (sons, couleur, etc.) afin de l’adapter à mes besoins.
 4. **US21**  
