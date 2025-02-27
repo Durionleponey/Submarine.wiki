@@ -20,16 +20,22 @@ Exemples de ce qu'il ne faut pas faire :
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+Backend : Node.js + TypeScript 
+DB : Supabase
 
 ## 2.1 Justification du choix 
 
+Pour le backend : Événementiel et non bloquant : idéal pour la communication temps réel (style WhatsApp). Typage statique : réduit les erreurs et facilite la maintenance. Écosystème riche : nombreuses bibliothèques pour la messagerie et les WebSockets.
+
+Pour la Db : Bonne modularité, possibilité de travail en react.
+
 # 3. Frontend
 
-Nous avons choisit React car il est très populaire et qu'il est facile de trouver de la documentation dessus.
+Frontend : React + TypeScript 
 
 ## 3.1 Justification du choix 
 
+Composants réutilisables : structure claire pour construire des interfaces interactives. Typage statique : cohérence avec le back-end, moins de bugs. Popularité : grosse communauté, tutoriels et soutien technique facilement accessibles.
 
 # 4. Autres choix
 
