@@ -26,7 +26,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+Nous avons choisit React car il est très populaire et qu'il est facile de trouver de la documentation dessus.
 
 ## 3.1 Justification du choix 
 
