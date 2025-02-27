@@ -29,7 +29,7 @@ Typage statique : cohérence avec le back-end, moins de bugs.
 Popularité : grosse communauté, tutoriels et soutien technique facilement accessibles.
 
 * Base de données :
-MongoDB : Elle offre une grande flexibilité pour stocker des données non structurées, gère facilement de gros volumes et s’intègre très bien avec Node.js et TypeScript.
+Supabase : Bonne modularité, possibilité de travail avec React, bonne cohérence Frontend-Backend
 
 ## Site du projet
 
