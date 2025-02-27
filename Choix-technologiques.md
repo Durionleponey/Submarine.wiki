@@ -20,7 +20,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 # 2. Backend : base de données
 
-Backend : Node.js + TypeScript 
+Backend : Node.js + TypeScript
 DB : Supabase
 
 ## 2.1 Justification du choix 
