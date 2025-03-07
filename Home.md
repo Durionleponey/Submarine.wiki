@@ -12,7 +12,7 @@ Willems | jwillems202415 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Création d'une application de messagerie instantanée axée sur la protection de la vie privée. Inspirée de WhatsApp, elle offrira des fonctionnalités avancées telles que des messages éphémères, un bouton de suppression d'urgence et un chiffrement. Destinée aux utilisateurs recherchant une communication sécurisée et confidentielle.
+[Résumé du projet : Création d'une application de messagerie instantanée axée sur la protection de la vie privée. Inspirée de WhatsApp, elle offrira des fonctionnalités avancées telles que des messages éphémères, possibilité de définir un temps après lequel un message disparaît automatiquement, message lisibles uniquement dans une zone géographique spécifique, un bouton de suppression d'urgence la possibilité d’envoyer des messages qui disparaissent immédiatement après la lecture. Destinée aux utilisateurs recherchant une communication sécurisée et confidentielle.
 
 , avec 1-3 maquettes principales pour illustrer.]
 
