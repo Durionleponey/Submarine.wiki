@@ -1,42 +1,52 @@
-# Résumé coaching 2c 
-```diff
-+ Le langage ou le framework choisi pour le backend, puis pour le frontend est décrit. Il s'agit de technologies "intéressantes" dans le cadre du projet.
-+ Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.  
-```
 
-# 1. Backend
+## Technologies choisies
 
-**[Technologies choisies avec justification]**
 
-## 1.1 Justification du choix 
+## Frontend
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+### React + TypeScript
+- **Composants réutilisables** → structure claire et flexible.
+- **Typage statique** → améliore la cohérence avec le backend et réduit les bugs.
+- **Grande popularité** → large communauté, nombreux tutoriels et support technique.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+### Apollo Client
+- **Gestion des requêtes GraphQL** → meilleure optimisation des appels API.
 
-# 2. Backend : base de données
 
-Backend : Node.js + TypeScript 
+## Backend
 
-DB : Supabase
+### Nest.js (Node.js)
+- **Basé sur TypeScript** → facilite la maintenance et la scalabilité.
+- **Structure modulaire et opinionée** → code plus organisé et maintenable.
 
-## 2.1 Justification du choix 
+### TypeScript
+- **Typage statique** → réduit les erreurs.
+- **Alignement avec le frontend** → améliore la cohérence du projet.
 
-Pour le backend : Événementiel et non bloquant : idéal pour la communication temps réel (style WhatsApp). Typage statique : réduit les erreurs et facilite la maintenance. Écosystème riche : nombreuses bibliothèques pour la messagerie et les WebSockets.
+### GraphQL
+- **Sélection fine des données** → évite de récupérer des informations inutiles.
+- **Typage strict** → validation automatique des données transmises.
+- **Plus performant que REST dans certains cas** → réduction du nombre de requêtes multiples.
 
-Pour la Db : Bonne modularité, possibilité de travail en react.
+### Apollo Server
+- **Décodage et gestion des requêtes GraphQL.**
+- **Middleware performant et flexible.**
 
-# 3. Frontend
+### Bcrypt
+- **Hachage des mots de passe** → renforce la sécurité des comptes utilisateurs.
 
-Frontend : React + TypeScript 
+### Joi
+- **Validation des entrées utilisateur** → empêche les données invalides d'être traitées.
+- **Vérification des types et des structures d'objets** **avant** leur insertion en base de données.
 
-## 3.1 Justification du choix 
+---
 
-Composants réutilisables : structure claire pour construire des interfaces interactives. Typage statique : cohérence avec le back-end, moins de bugs. Popularité : grosse communauté, tutoriels et soutien technique facilement accessibles.
+## Base de données
 
-# 4. Autres choix
+### MongoDB
+- **Base orientée documents (NoSQL)** → structure flexible, facile à faire évoluer.
+- **Pas de jointures complexes** → meilleures performances sur des gros volumes de données.
+- **Très populaire** → support étendu et nombreux outils disponibles.
+- **Petit défi perso** → envie d'apprendre une autre techno que SQL.
 
+---
