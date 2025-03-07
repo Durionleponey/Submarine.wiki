@@ -1,6 +1,4 @@
 
-# Technologies choisies
-
 
 # Frontend
 
