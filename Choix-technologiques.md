@@ -1,8 +1,8 @@
 
-## Technologies choisies
+# Technologies choisies
 
 
-## Frontend
+# Frontend
 
 ### React + TypeScript
 - **Composants réutilisables** → structure claire et flexible.
@@ -13,7 +13,7 @@
 - **Gestion des requêtes GraphQL** → meilleure optimisation des appels API.
 
 
-## Backend
+# Backend
 
 ### Nest.js (Node.js)
 - **Basé sur TypeScript** → facilite la maintenance et la scalabilité.
@@ -41,7 +41,7 @@
 
 ---
 
-## Base de données
+# Base de données
 
 ### MongoDB
 - **Base orientée documents (NoSQL)** → structure flexible, facile à faire évoluer.
