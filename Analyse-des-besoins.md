@@ -51,6 +51,11 @@ L'application de messagerie proposée vise principalement à répondre à un bes
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
+![Submarine Image 1](https://raw.githubusercontent.com/Durionleponey/Submarine/dev/wiki/submarine%20(1).png)
+
+![Submarine Image 2](https://raw.githubusercontent.com/Durionleponey/Submarine/dev/wiki/submarine%20(2).png)
+
+
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 
 L'objectif principal de cette messagerie est la confidentialité de ses utilisateurs. Ils ne seront pas tenus de lier à leur compte un identifiant personnel comme un numéro de téléphone ou encore une adresse e-mail.
