@@ -28,11 +28,6 @@ Discord, Messenger, Téléphone, Resto U, bars dans louvain-la-neuve, son appart
 
 3 fois par semaines au resto u de l'UCL.
 
-### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
-
-
 
 ## 1.2.2 Compte-rendu de tous les contacts avec le client
 
