@@ -21,6 +21,8 @@
 
 
 # 2. Schémas, diagrammes et infos
+![Submarine UML](https://raw.githubusercontent.com/Durionleponey/Submarine/dev/wiki/uml.png)
+
 
 ## 2.1 Diagrammes liés à la base de données
 
