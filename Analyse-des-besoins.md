@@ -18,22 +18,28 @@
  
 ## 1.1 Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Le client est un ami de Robin, Vincent Toskas, étudiant en première année à l'Université catholique de Louvain (UCL) en SINF. Bien qu'il ne soit pas encore actif sur le marché du travail, il s'intéresse aux nouvelles technologies et à la protection de la vie privée en ligne.
 
 ## 1.2 Contacts avec le client
 
+Discord, Messenger, Téléphone, Resto U, bars dans louvain-la-neuve, son appartement.
+
 ### 1.2.1 Organisation des interactions avec le client
+
+3 fois par semaines au resto u de l'UCL.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+
+## 1.2.2 Compte-rendu de tous les contacts avec le client
+
+| Date       | Éléments discutés | Feedback du client |
+|------------|------------------|--------------------|
+| **12/02/2025** | **Première discussion sur le projet** au resto U. Vincent exprime son intérêt pour une application de messagerie ultra-sécurisée. Il mentionne son besoin d’une interface simple et intuitive, avec un mode sombre natif. | Enthousiaste, il aime l'idée d'une app focalisée sur la vie privée. Il propose d'ajouter une option pour envoyer des fichiers éphémères. |
+| **27/02/2025** | **Présentation d’une maquette rapide (Figma).** Discussion sur l’UX/UI : icônes épurées, inspiration Telegram/Signal. Vincent trouve que les couleurs proposées sont trop flashy. On parle aussi du stockage des messages et des possibilités d’auto-destruction. | Il aimerait un design plus minimaliste. |
 
 
 # 2. Description du Projet
