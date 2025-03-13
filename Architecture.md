@@ -19,6 +19,42 @@
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
+Attributs :
+nom (String) : Le nom de l’utilisateur.
+idUtilisateur (int) : Un identifiant unique pour différencier les utilisateurs.
+Méthodes :
+seConnecter() : Permet à l’utilisateur de se connecter au système.
+envoyerMessage(destinataire, message) : Envoie un message à un autre utilisateur.
+recevoirMessage(expediteur, message) : Reçoit un message d’un autre utilisateur.
+rejoindreChat(chat) : Permet de rejoindre un chat temporaire.
+quitterChat(chat) : Quitte la discussion.
+
+Attributs :
+idChat (int) : Identifiant unique du chat.
+participants (ListUtilisateur) : Liste des utilisateurs présents dans le chat.
+historique (ListMessage) : Liste des messages échangés.
+Méthodes :
+ajouterParticipant(utilisateur) : Ajoute un utilisateur au chat.
+retirerParticipant(utilisateur) : Retire un utilisateur du chat.
+envoyerMessage(expediteur, message) : Envoie un message dans le chat.
+supprimerChat() : Supprime le chat lorsque tous les participants sont partis.
+
+Attributs :
+contenu (String) : Le texte du message.
+heureEnvoi (Date) : L’heure et la date de l’envoi.
+expediteur (Utilisateur) : L’utilisateur qui a envoyé le message.
+
+Attributs :
+chatsActifs (ListChatTemporaire) : Liste des chats temporaires en cours.
+Méthodes :
+creerChat(utilisateur) : Crée un nouveau chat et ajoute l’utilisateur.
+supprimerChat(chat) : Supprime un chat vide.
+diffuserMessage(chat, message) : Envoie un message à tous les participants du chat.
+
+Un Utilisateur peut participer à plusieurs chats temporaires.
+Un ChatTemporaire contient plusieurs messages.
+Le ServeurChat gère plusieurs chats temporaires.
+Un Utilisateur utilise le ServeurChat pour rejoindre un chat.
 
 # 2. Schémas, diagrammes et infos
 ![Submarine UML](https://raw.githubusercontent.com/Durionleponey/Submarine/dev/wiki/uml.png)
