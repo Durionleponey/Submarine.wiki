@@ -31,10 +31,8 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 
 QUENTIN HENRARD (Salfahin) : -US22 : Recherche de messages https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99576822
-
-                             -US23 : Recherche de conversations https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99576946
-
-                             -US24 : Recherche d'utilisateur https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99577031
+-US23 : Recherche de conversations https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99576946
+-US24 : Recherche d'utilisateur https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99577031
 
 
 NATHAN BRICO (Bommer5) : -US30 message selon géolocalisation
