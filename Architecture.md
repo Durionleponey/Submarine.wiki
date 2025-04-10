@@ -73,9 +73,12 @@ Un Utilisateur utilise le ServeurChat pour rejoindre un chat.
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+![image](https://github.com/user-attachments/assets/db26f720-6fef-4894-b6a2-d333c74c243f)
+
 
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![image](https://github.com/user-attachments/assets/7a6c6d4f-d2ff-47ac-9e08-bc44fa431bbc)
+
+
 
