@@ -54,6 +54,17 @@ export type CreateChatInput = {
 
 ```
 
+####CreateMessage type
+
+```graphql
+
+export type CreateMessageInput = {
+  chatId: Scalars['String']['input'];
+  content: Scalars['String']['input'];
+};
+
+```
+
 ###Queries
 
 ```graphql
