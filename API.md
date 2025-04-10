@@ -20,7 +20,7 @@ Nous avons utilisé GraphQL pour la majorité du projet en raison de sa flexibil
 
 ###GraphQL
 
-###Qwery
+###Queries
 
 ```graphql
 
@@ -121,3 +121,5 @@ export class CreateUserInput {
 
 
 ## 3. Outils utilisés pour développer et tester l'API 
+
+Postman, mongodbcompass & graphQL playground.
