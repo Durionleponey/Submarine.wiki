@@ -14,8 +14,110 @@
 
 ```
 ## 1. Choix de conception pour l'API
+Nous avons utilisé GraphQL pour la majorité du projet en raison de sa flexibilité, idéale pour gérer des requêtes variées et fréquentes. Cependant, nous avons opté pour une API REST pour le login, car cette opération est simple, standardisée et ne nécessite pas la souplesse de GraphQL.
 
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+
+###GraphQL
+
+###Qwery
+
+```graphql
+
+users: [User!]!
+
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+
+user(
+id: String!
+): User!
+
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+userMail(
+email: String!
+): User!
+
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+
+me: User!
+
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+
+
+chatss: [Chat!]!
+
+type Chat {
+_id: ID!
+userId: String!
+isPrivate: Boolean!
+userIds: [String!]!
+name: String
+}
+
+chat(
+_id: String!
+): Chat!
+
+type Chat {
+_id: ID!
+userId: String!
+isPrivate: Boolean!
+userIds: [String!]!
+name: String
+}
+
+```
+
+###Mutation
+
+```graphql
+
+createUser(
+createUserInput: CreateUserInput!
+): User!
+
+
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+export class CreateUserInput {
+
+
+  @Field()
+  @IsEmail()
+  email: string;
+
+  @Field()
+  @IsStrongPassword()
+  password: string;
+}
+
+
+
+
+
 
 ## 3. Outils utilisés pour développer et tester l'API 
