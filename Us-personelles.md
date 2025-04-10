@@ -30,6 +30,13 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
 
+QUENTIN HENRARD (Salfahin) : -US22 : Recherche de messages
+                             -US23 : Recherche de conversations
+                             -US24 : Recherche d'utilisateur
+
+
+NATHAN BRICO (Bommer5) : -US30 message selon géolocalisation
+
 
 
 
