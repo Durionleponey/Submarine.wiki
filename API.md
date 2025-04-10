@@ -20,6 +20,40 @@ Nous avons utilisé GraphQL pour la majorité du projet en raison de sa flexibil
 
 ###GraphQL
 
+####Abstract interface
+
+```graphql
+
+export interface Abstract {
+    _id: string;
+}
+
+
+```
+
+####User interface
+
+```graphql
+
+export interface User extends Abstract{
+    email: string;
+}
+
+```
+
+####CreateChatInput interface
+
+```graphql
+
+export type CreateChatInput = {
+  isPrivate: Scalars['Boolean']['input'];
+  name?: InputMaybe<Scalars['String']['input']>;
+  userIds?: InputMaybe<Array<Scalars['String']['input']>>;
+};
+
+
+```
+
 ###Queries
 
 ```graphql
@@ -31,7 +65,6 @@ _id: ID!
 email: String!
 password: String!
 }
-
 
 user(
 id: String!
@@ -92,6 +125,7 @@ name: String
 
 ```graphql
 
+
 createUser(
 createUserInput: CreateUserInput!
 ): User!
@@ -117,7 +151,75 @@ export class CreateUserInput {
 
 
 
+updateUser(
+updateUserInput: UpdateUserInput!
+): User!
 
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+UpdateUserInput extends CreateUserInput {
+}
+
+removeUser: User!
+
+type User {
+_id: ID!
+email: String!
+password: String!
+}
+
+createChat(
+createChatInput: CreateChatInput!
+): Chat!
+
+type Chat {
+_id: ID!
+userId: String!
+isPrivate: Boolean!
+userIds: [String!]!
+name: String
+}
+
+updateChat(
+updateChatInput: UpdateChatInput!
+): Chat!
+
+type Chat {
+_id: ID!
+userId: String!
+isPrivate: Boolean!
+userIds: [String!]!
+name: String
+}
+
+
+removeChat(
+id: Int!
+): Chat!
+
+type Chat {
+_id: ID!
+userId: String!
+isPrivate: Boolean!
+userIds: [String!]!
+name: String
+}
+
+
+create(
+CreateMessageInput: CreateMessageInput!
+): Message!
+
+type Message {
+_id: ID!
+content: String!
+createdAt: DateTime!
+userId: String!
+}
 
 
 ## 3. Outils utilisés pour développer et tester l'API 
