@@ -26,99 +26,35 @@
 - Ne peut pas accéder aux discussions avant la création d’un compte
 
 
-# 2. EPICs & 3. User Stories
+# 2. EPICs
 
 
-# EPIC 1 : Gestion des comptes et sécurité
+**Liste des différents EPICs**
 
-- **Objectif** : Permettre l’inscription, l’authentification anonyme et la gestion sécurisée des comptes.
+- EPIC 1 : Gestion des comptes et sécurité
 
+Objectif : Permettre l’inscription, l’authentification anonyme et la gestion sécurisée des comptes.  
 Sous cet EPIC tombe toute fonctionnalité relative à la gestion des comptes utilisateurs ainsi qu'à leur sécurisation.
 
-### User Stories
-1. **US1**  
-   En tant que *futur utilisateur*, je souhaite **créer un compte chiffré** afin de m’inscrire de manière anonyme.
-2. **US2**  
-   En tant que *membre*, je souhaite **gérer mon pseudo et mon avatar** afin de personnaliser mon profil.
-3. **US3**  
-   En tant que *membre*, je souhaite **réinitialiser mon compte de façon sécurisée** afin de retrouver l’accès en cas d’oubli de mot de passe.
+- EPIC 2 : Messagerie instantanée
 
----
-
-# EPIC 2 : Messagerie instantanée
-
-- **Objectif** : Offrir un chat en temps réel avec envoi de textes, images, etc.
-
+Objectif : Offrir un chat en temps réel avec envoi de textes, images, etc.  
 Sous cet EPIC tombe toute fonctionnalité concernant le service de messagerie.
 
-### User Stories
-1. **US4**  
-   En tant que *membre*, je souhaite **envoyer des messages instantanés** afin de communiquer en temps réel.
-2. **US5**  
-   En tant que *membre*, je souhaite **recevoir des messages instantanés** afin de communiquer en temps réel.
-3. **US6**   
-   En tant que *membre*, je souhaite **joindre des images** afin de partager divers contenus. 
-4. **US7**   
-   En tant que *membre*, je souhaite **joindre des fichiers** afin de partager divers contenus.
-5. **US8**  
-   En tant que *membre*, je souhaite **envoyer des messages de type GIF** afin de personnaliser mes interactions avec mon interlocuteur
-6. **US9**  
-   En tant que *membre*, je souhaite **intégrer des émojis a mes messages** afin de personnaliser mes interactions avec mon interlocuteur
-7. **US10**   
-   En tant que *membre*, je souhaite **envoyer du code** afin de pouvoir partager mon travail de manière claire
-8. **US11**   
-   En tant que *membre*, je souhaite **recevoir des notifications** afin d’être averti des nouveaux messages.
-9. **US12**   
-   En tant que *membre*, je souhaite **voir le statut (lu / non lu) de mes messages** afin de savoir si mes correspondants ont reçu et lu mon message.
-10. **US13**  
-   En tant que *membre*, je souhaite **avoir la dates et l'heure des messages** afin de d'avoir un bon suivis temporel des conversations
+- EPIC 3 : Gestion des messages
 
----
+Objectif : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
 
-# EPIC 3 : Gestion des messages
+Cet EPIC regroupe toute fonctionnalité ❓️
 
-- **Objectif** : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
+- EPIC 4 : UX et UI
 
-Cet EPIC regroupe toute fonctionnalité 
-
-### User Stories
-1. **US14**  
-   En tant que *membre*, je souhaite **définir un délai d’expiration** pour chaque message afin de protéger ma vie privée.
-2. **US15**  
-   En tant que *membre*, je souhaite **détruire manuellement un message** afin de l’effacer immédiatement de la conversation.
-3. **US16**  
-   En tant que *membre*, je souhaite **confirmer la destruction d’un message** afin d’éviter une suppression involontaire.
-4. **US17**  
-   En tant que *membre*, je souhaite **limiter ou supprimer l’historique** afin que les messages n’apparaissent plus après leur destruction.
-
----
-
-# EPIC 4 : UX et UI
-
-- **Objectif** : Proposer une interface claire et personnalisable, adaptée à un usage mobile.
-
+Objectif : Proposer une interface claire et personnalisable, adaptée à un usage mobile.  
 Cet EPIC concerne toute fonctionnalité concernant la navigation de l'interface, l'expérience utilisateur du client Submarine (client signifiant ici l'application/le terminal de l'utilisateur) ainsi que son design (palette de couleurs, icônes etc.).
 
-### User Stories
-1. **US18**  
-   En tant que *membre*, je souhaite **basculer entre un thème clair et un thème sombre** afin d’ajuster l’affichage à mes préférences.
-2. **US19**  
-   En tant que *membre*, je souhaite **des menus intuitifs** afin d’accéder rapidement aux principales fonctionnalités.
-3. **US20**  
-   En tant que *membre*, je souhaite **personnaliser le site (& l’application)** (sons, couleur, etc.) afin de l’adapter à mes besoins.
-4. **US21**  
-   En tant que *membre*, je souhaite **configurer l’accessibilité** (taille de police, contraste) afin de faciliter l’usage pour tous.
-5. **US22**  
-   En tant que *membre*, je souhaite **pouvoir rechercher des messages** afin de faciliter la prise en main de l'application.
-6. **US23**  
-   En tant que *membre*, je souhaite **pouvoir rechercher des conversations** afin de faciliter la prise en main de l'application.
-7. **US24**  
-   En tant que *membre*, je souhaite **pouvoir rechercher des utilisateurs** afin de faciliter la prise en main de l'application.
-8. **US25**  
-   En tant que *membre*, je souhaite **avoir une prévisualisation de mes dernières conversations** afin de naviguer efficacement entre plusieurs conversations.
+# 3. User Stories personnelles
 
-
-
+```
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement du projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personnelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
 
@@ -134,3 +70,20 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+```
+
+## BRICO Nathan
+
+✍
+
+## CLAREMBEAUX Robin
+
+✍
+
+## HENRARD Quentin
+
+✍
+
+## WILLEMS Julien
+
+✍
