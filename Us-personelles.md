@@ -27,58 +27,14 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, ...
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
-# 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+# US personnelles par étudiant avec les liens pour y accéder
 
+Voici, ci-dessous, la liste des différentes US personnelles des différents membres composant l'équipe ainsi que le lien permettant d'accéder à la description de ces dernières :
 
-QUENTIN HENRARD (Salfahin) : -US22 : Recherche de messages https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99576822
--US23 : Recherche de conversations https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99576946
--US24 : Recherche d'utilisateur https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99577031
+- BRICO Nathan (Bommer5) → [US30 : Message selon géolocalisation](https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=102840433)
 
+- CLAREMBAUX Robin (Durionleponey) → [US04 : Envoi de messages](https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=98711480)
 
-NATHAN BRICO (Bommer5) : -US30 message selon géolocalisation
+- HENRARD Quentin (Salfahin) → [US24 : Recherche d'utilisateur](https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99577031)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- WILLEMS Julien (jwillems202415) → [US12 : Status des messages](https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=98720089)
