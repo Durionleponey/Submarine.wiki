@@ -18,9 +18,9 @@ Nous avons utilisé GraphQL pour la majorité du projet en raison de sa flexibil
 
 ## 2. Documentation de l'API
 
-###GraphQL
+### GraphQL
 
-####Abstract interface
+#### Abstract interface
 
 ```graphql
 
@@ -31,7 +31,7 @@ export interface Abstract {
 
 ```
 
-####User interface
+#### User interface
 
 ```graphql
 
@@ -41,7 +41,7 @@ export interface User extends Abstract{
 
 ```
 
-####CreateChatInput interface
+#### CreateChatInput interface
 
 ```graphql
 
@@ -54,7 +54,7 @@ export type CreateChatInput = {
 
 ```
 
-####CreateMessage type
+#### CreateMessage type
 
 ```graphql
 
@@ -65,7 +65,7 @@ export type CreateMessageInput = {
 
 ```
 
-###Queries
+### Queries
 
 ```graphql
 
@@ -132,7 +132,7 @@ name: String
 
 ```
 
-###Mutation
+### Mutation
 
 ```graphql
 
