@@ -21,34 +21,36 @@ INDIVIDUEL
 
 # 1. Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Dans le cadre de ce projet, nous n’avons pas mis en place de tests automatisés (tests unitaires, d’intégration, ou end-to-end) avec du code. En revanche, nous avons effectué des tests manuels réguliers tout au long du développement, notamment via l’utilisation d’outils comme GraphQL Playground et Postman pour valider le bon fonctionnement de l’API et les échanges frontend/backend.
+
+Nous avons également utilisé les consoles navigateur (DevTools) pour tester certaines interactions côté frontend.
+
 
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+Les tests d'API ont été réalisés via **Postman** et **GraphQL Playground**.  
+Nous avons simulé des scénarios utilisateurs pour vérifier les mutations, les requêtes, la gestion des erreurs et des droits d’accès.  
+Nous n’avons pas utilisé de base de données dédiée pour les tests : toutes les vérifications ont été faites sur l’environnement de développement.
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+Les tests d'API ont été réalisés via **Postman** et **GraphQL Playground**.  
+Nous avons simulé des scénarios utilisateurs pour vérifier les mutations, les requêtes, la gestion des erreurs et des droits d’accès.  
+Nous n’avons pas utilisé de base de données dédiée pour les tests : toutes les vérifications ont été faites sur l’environnement de développement.
+
 
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+Aucun test end-to-end automatisé n’a été réalisé. Les scénarios ont été testés manuellement via l’interface utilisateur, en naviguant dans l'application comme le ferait un utilisateur final.
+
 
 # 3. Rapport de test et interprétation
 
+Les tests manuels réalisés tout au long du projet nous ont permis de détecter plusieurs bugs ou comportements inattendus (erreurs de validation, comportements UI incohérents, etc.), qui ont été corrigés au fur et à mesure.  
+Même si aucun code coverage n’a été mesuré, nous avons cherché à couvrir l’ensemble des fonctionnalités critiques par ces tests manuels.
 
 
 # 4. Tests individuels (a priori pour US personnelles)
@@ -67,7 +69,18 @@ Dans le cadre de la réalisation des tests, j’ai utilisé plusieurs outils afi
 
 Pour la dimension sécurité, j’ai employé Burp Suite, ce qui m’a permis de détecter d’éventuelles failles, comme les injections GraphQL ou les problèmes liés à la gestion des headers et des autorisations. Enfin, j’ai également utilisé GraphQL Studio plus tard dans le projet, notamment pour gérer les cookies.
 
-## 4.3 Etudiant 3
+## 4.3 Nathan (Bommer5)
+
+Pour ma User Story, j’ai mis en place une fonctionnalité de messages géolocalisés.  
+Les tests que j’ai réalisés manuellement sont les suivants :
+
+- **Vérification de la visibilité du message** en fonction de la position géographique simulée via GraphQL Playground.
+- **Test du fallback** : si l’utilisateur est hors zone, un message alternatif s’affiche correctement.
+- **Test des permissions** : vérification que l’auteur du message peut toujours voir son propre message, même hors de la zone géographique.
+- **Gestion des erreurs** : j’ai testé les cas où les coordonnées GPS sont invalides ou manquantes.
+- **Validation de la logique côté serveur** : en manipulant manuellement les variables `latitude`, `longitude`et le `radius`.
+
+Ces tests ont permis de s’assurer que le comportement attendu était bien respecté dans les différents cas d’usage.
 
 ## 4.4 Etudiant 4
 
