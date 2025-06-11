@@ -61,7 +61,11 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-## 4.2 Etudiant 2
+## 4.2 Robin (Durionleponey)
+
+Dans le cadre de la réalisation des tests, j’ai utilisé plusieurs outils afin d’assurer une couverture fonctionnelle et sécuritaire de l’API. Tout d’abord, j’ai utilisé GraphQL Playground pour tester les requêtes de manière interactive et affiner les schémas de réponse. J’ai ensuite eu recours à Postman pour simuler différents scénarios utilisateurs, tester les mutations et requêtes avec divers jeux de données, et observer les réponses du serveur.
+
+Pour la dimension sécurité, j’ai employé Burp Suite, ce qui m’a permis de détecter d’éventuelles failles, comme les injections GraphQL ou les problèmes liés à la gestion des headers et des autorisations. Enfin, j’ai également utilisé GraphQL Studio plus tard dans le projet, notamment pour gérer les cookies.
 
 ## 4.3 Etudiant 3
 
