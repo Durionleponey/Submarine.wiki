@@ -518,12 +518,52 @@ Un Utilisateur utilise le ServeurChat pour rejoindre un chat.
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+### Schéma EA / relationnel de la base de données
 
-## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
+Même si on utilise MongoDB (qui est une base NoSQL), on a quand même modélisé notre base en suivant la méthode entité-association (EA), ce qui nous a aidés à bien réfléchir à la structure des données.
+
+Voici les principales entités qu’on retrouve dans l’application :
+
+- **Utilisateur** : contient un id, un nom/pseudo et un mot de passe. C’est l’entité centrale, car tout part d’un utilisateur.
+- **ChatTemporaire** : représente une discussion. Il contient une liste de participants (références vers des utilisateurs) et une liste de messages.
+- **Message** : contient le texte, la date d’envoi, et l’expéditeur. Il appartient toujours à un seul chat.
+
+Même si ce n’est pas une base relationnelle, on a organisé les données comme ça dans MongoDB :
+- Une collection `users` pour les utilisateurs
+- Une collection `chats` qui contient les participants et un `chatId`
+- Une collection `messages` qui contient les messages avec une référence vers le `chatId` et l’auteur
+
+Ce modèle est simple, mais il est déjà assez flexible pour nos besoins actuels (et permettrait plus tard d’ajouter des pièces jointes, des statuts de lecture, etc.).
+
+---
+
+## 2.2 Résumé du fonctionnement général de l'application
+
+
+L’application Submarine fonctionne comme une messagerie sécurisée accessible via une interface web. Elle repose sur une architecture classique **frontend / backend / base de données**, avec une communication via **GraphQL**.
+
+L’objectif est d’offrir une expérience fluide et rapide à l’utilisateur, tout en respectant sa vie privée (pas de numéro).
+
+### Parcours utilisateur type
+
+1. L’utilisateur accède à la page d’accueil.
+2. Il peut s’inscrire en choisissant juste un pseudonyme et un mot de passe.
+3. Une fois connecté, il arrive sur la liste de ses discussions.
+4. Il peut se faire ajouter dans une discussion existante ou en créer une nouvelle.
+5. Il peut envoyer des messages, qui apparaissent en temps réel dans la discussion.
+
+
+### Échange de données
+
+L’envoi, la réception et la suppression de messages se font **via des mutations GraphQL**. Le frontend utilise **Apollo Client** pour envoyer ces requêtes au backend, qui est développé avec **NestJS**.  
+Le backend vérifie la validité des requêtes (authentification JWT) et interagit avec **MongoDB** pour lire ou écrire les données.
+
+
+
+
 
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
+/
 
 # 3. Frontend
 
