@@ -77,7 +77,7 @@ Willems | jwillems202415 | [Lien US] | [Lien US]
 * [Gestionnaire de tâches](https://github.com/users/Durionleponey/projects/2/views/1)
 * Pas de Gestionnaire de temps utilisé (Utilisation de chrono)
 * [Fichier de suivi](https://github.com/users/Durionleponey/projects/2/views/2)
-* [Documentation de l'API](https://url_to_fill)
+* [Documentation de l'API](https://github.com/Durionleponey/Submarine/wiki/API)
 * [Vidéo de présentation du projet final](https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-L05-Messagerie/Documents%20partages/L05-Messagerie/2025-06-10%2019-17-54.mkv?csf=1&web=1&e=VS5Us6)
 
 
