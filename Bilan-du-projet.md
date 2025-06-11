@@ -3,11 +3,19 @@ La vidéo de présentation a été déposée dans notre canal Teams
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Nous avons atteint un objectif satisfaisant dans le cadre de ce projet. Chaque phase (analyse, conception, développement, documentation) a été menée jusqu’à un niveau fonctionnel.
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+La web app permet d’envoyer et consulter des messages, avec une fonctionnalité bonus : la **géolocalisation** des messages, permettant d’en rendre certains visibles uniquement dans une zone précise.
 
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+Le client va recevoir une démonstration de la fonctionnalité et va validé son utilité pédagogique. L’équipe est globalement satisfaite du résultat.
+
+### Bugs ou dettes techniques
+
+- Pas de tests automatisés mis en place (uniquement tests manuels)
+- Gestion d’erreur à renforcer côté frontend
+
+Les issues associées sont présentes dans notre repo GitHub pour chaque tâche non finalisée ou améliorable.
+
 
 # 2. Points forts du projet
 
@@ -15,13 +23,24 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
+- Application fonctionelle
+- Séparation des services via Docker (Nginx, API, DB)
+- Sécurité renforcée (cookies sécurisés, DB non exposée, fail2ban)
+- Collaboration efficace sur GitHub avec branches, issues et PR
+
 ## Etudiant 1
 
 ## Etudiant 2
 
-## Etudiant 3
+## Etudiant 3 - Robin
 
-## Etudiant 4
+- Travail très conséquent (plus de 200h)
+- Dev principal : Backend, API, sécurité
+
+## Etudiant 4 – Nathan Brico
+
+- Tests manuels des US géolocalisées
+- Participation au débogage en fin de projet
 
 # 3. Bilan de la Collaboration
 
