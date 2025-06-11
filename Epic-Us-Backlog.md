@@ -76,7 +76,7 @@ Fournir également avant d'implémenter :
 ## US-P1 – En tant qu’utilisateur, je souhaite envoyer un message visible uniquement dans une zone géographique afin de favoriser les échanges locaux.
 
 - **Code unique** : US-P1  
-- **Auteur** : Bommer5 (rédigée manuellement)  
+- **Auteur** : Bommer5  
 - **Priorité** : Haute  
 - **Valeur pour le client** : Cette fonctionnalité permet de rendre un message visible uniquement à proximité d’un lieu précis, ce qui renforce la pertinence locale des échanges (ex : événement, quartier, campus).
 
@@ -111,7 +111,40 @@ Les utilisateurs situés dans la zone voient le contenu du message. En dehors, i
 
 ## CLAREMBEAUX Robin
 
-Création d'une application de messagerie instantanée (hors restriction de géolocalisation) & mise en production
+## US-P2 – En tant qu’utilisateur, je souhaite envoyer un message texte afin de communiquer avec les autres participants d’une conversation.
+
+- **Code unique** : US-P2  
+- **Auteur** : Robin  
+- **Priorité** : Très haute  
+- **Valeur pour le client** : Cette fonctionnalité est essentielle pour permettre aux utilisateurs de s’exprimer et d’interagir avec les autres dans le cadre d’une discussion en ligne.
+
+### Description
+
+L’utilisateur, depuis l’interface de chat, peut :
+- Saisir un message dans un champ prévu à cet effet
+- Valider l’envoi via un bouton ou la touche "Entrée"
+
+
+Le champ de saisie doit être réinitialisé après envoi pour permettre la rédaction du message suivant.
+
+### Critères d’acceptation
+
+- [ ] Un champ de saisie est visible et accessible
+- [ ] Un message peut être rédigé et validé
+- [ ] Le message est envoyé instantanément dans la discussion avec l’auteur et l’heure
+- [ ] Le champ est vidé automatiquement après l’envoi
+- [ ] Les erreurs sont gérées (ex : tentative d’envoi vide )
+
+### Tâches techniques
+
+- Créer le champ de saisie avec bouton de validation
+- Gérer l'état du champ après validation
+- Gérer les cas d’erreur simples (champ vide, absence de session utilisateur)
+
+### Estimation
+
+- **Durée estimée** : 1 journée  
+- **Complexité** : Moyenne
 
 ## HENRARD Quentin
 
