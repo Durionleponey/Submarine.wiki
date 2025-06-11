@@ -78,7 +78,7 @@ Fournir également avant d'implémenter :
 
 ## CLAREMBEAUX Robin
 
-Création d'une application de messagerie instantanée (hors restriction de géolocalisation)
+Création d'une application de messagerie instantanée (hors restriction de géolocalisation) & mise en production
 
 ## HENRARD Quentin
 
