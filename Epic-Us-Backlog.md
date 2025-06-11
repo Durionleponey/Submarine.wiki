@@ -78,7 +78,7 @@ Fournir également avant d'implémenter :
 
 ## CLAREMBEAUX Robin
 
-✍
+Création d'une application de messagerie (instantanée hors restriction de géolocalisation)
 
 ## HENRARD Quentin
 
