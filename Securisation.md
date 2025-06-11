@@ -60,7 +60,7 @@ ASPECTS LEGAUX
 
 ### 1.5 Diagramme de flux de données
 
-_(À insérer ici ou en image sur le wiki — représentant les échanges : client ⇄ Nginx ⇄ API ⇄ DB)_
+
 
 ---
 
