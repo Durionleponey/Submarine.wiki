@@ -43,33 +43,42 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 ```
 
 # 1. Organisation du groupe
+Notre groupe s’organise de manière souple mais efficace. Nous nous retrouvons en présentiel environ 1 fois par semaine (à l’EPHEC) pour des sessions de travail collaboratif. En plus de cela, nous avons des échanges fréquents via Discord pour les discussions rapides, les partages de code, ou les urgences.
+Les tâches sont planifiées directement dans le gestionnaire de projet GitHub, où chacun s’assigne des tâches à réaliser selon ses compétences.
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+La répartition du travail n’a pas été équilibrée entre les membres du groupe, ce qui a pu impacter l’ambiance générale. Malgré cela, nous avons réussi à maintenir une bonne entente.
+
+
 
 # 3. Outils utilisés
 
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+Nous avons utilisé le gestionnaire de projets intégré à GitHub. Les colonnes sont organisées en Backlog, To do, In progress, To review et Done. Chaque tâche est associée soit à une User Story, soit à une tâche technique. Les membres du groupe s'assignent eux-mêmes les tâches selon leurs compétences et leur disponibilité. En cours de projet, nous avons simplifié certaines colonnes pour plus de clarté.
 
 ## 3.2 Gestionnaire de temps
 
+Nous n’avons pas utilisé d’outil de time-tracking dédié, mais chaque membre a indiqué dans le fichier de suivi hebdomadaire le temps estimé et le temps réellement passé par tâche. Cela permet de suivre l’évolution et d’avoir une idée des efforts fournis par chacun.
+
 ## 3.3 Outils de communication et de partage
+
+La communication principale s’est faite via Discord, avec un salon par thème (backend, frontend, bugs, etc.).
 
 ## 3.4 Outils de développement
 
-_[IDE, extensions, test, etc...]_
+Nous avons principalement utilisé Visual Studio Code comme IDE, avec des extensions comme Prettier et ESLint pour le formatage et la vérification du code. GitHub a été utilisé pour le versioning, avec des branches dédiées par fonctionnalité.
 
 ## 3.5 Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
+Nous avons utilisé Figma pour concevoir les maquettes du frontend. Cet outil a permis de partager rapidement une vision commune de l’interface avant le développement.
 
 
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+Nous avons défini une convention de nommage des fichiers, des variables et des fonctions, inspirée des standards JavaScript/TypeScript. Ces conventions ont été décrites dans le wiki pour assurer la cohérence entre les membres du groupe.
+Un linter (ESLint) a été configuré dès le début du projet et utilisé en combinaison avec Prettier pour garder un code propre et lisible.
+Le code est commenté aux endroits critiques, en suivant l’approche de documentation minimale mais utile. Globalement, l’objectif a été de rendre le code compréhensible par un développeur extérieur au projet.
