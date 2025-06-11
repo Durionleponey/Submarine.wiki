@@ -61,8 +61,18 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 L'objectif principal de cette messagerie est la confidentialité de ses utilisateurs. Ils ne seront pas tenus de lier à leur compte un identifiant personnel comme un numéro de téléphone ou encore une adresse e-mail.
 
 ## 2.5. Contraintes 
+-Technologies choisies (React, GraphQL, MongoDB…)
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+-Pas d’identification via email/téléphone
+
+-Confidentialité maximale → pas de tracking
+
+-Ressources limitées (temps, nombre d’étudiants, pas de support long terme)
+
+-Utilisation uniquement en français
+
+-Délais imposés par le cours
+
 
 ## 2.6. Alternatives existantes
 
