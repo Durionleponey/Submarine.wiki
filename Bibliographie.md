@@ -49,7 +49,7 @@
 * CNIL, *RGPD : Les grands principes*, 2024, CNIL, https://www.cnil.fr/fr/rgpd-les-grands-principes  
   Consulté le 18 avril 2025 (intégré dans l’analyse légale du wiki)
 
-
+---
 # Utilisation de l'intelligence artificielle
 
 Dans le cadre de ce projet, nous avons fait usage de l'intelligence artificielle (IA), notamment ChatGPT (OpenAI), pour nous assister dans plusieurs aspects de notre travail :
