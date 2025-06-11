@@ -95,7 +95,9 @@ _(À insérer ici ou en image sur le wiki — représentant les échanges : clie
 ### 4.2 Mise en œuvre de ces contraintes
 
 
-- L’application utilise des **cookies** pour la gestion de session (authentification, token, etc.).
+- L’application utilise des **cookies** pour la gestion de session (authentification, token, etc.) uniquement vable sur notre site en https.
+![image](https://github.com/user-attachments/assets/67aef6a1-ad9f-47e8-b7fe-09ac2a10b89d)
+
 - Aucun cookie tiers n’est utilisé (pas de tracking ou publicité). 
 - Données stockées localement sans transfert externe.  
 - Utilisation uniquement des données strictement nécessaires (pas d’email, pas de téléphone).  
