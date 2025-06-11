@@ -33,7 +33,7 @@ Voici, ci-dessous, la liste des différentes US personnelles des différents mem
 
 - BRICO Nathan (Bommer5) → [US30 : Message selon géolocalisation](https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=102840433)
 
-- CLAREMBAUX Robin (Durionleponey) → [Création d'une application de messagerie instantanée (hors restriction de géolocalisation) & mise en production](https://github.com/users/Durionleponey/projects/2/views/2)
+- CLAREMBAUX Robin (Durionleponey) → Création d'une application de messagerie instantanée
 
 - HENRARD Quentin (Salfahin) → [US24 : Recherche d'utilisateur](https://github.com/users/Durionleponey/projects/2/views/1?pane=issue&itemId=99577031)
 
