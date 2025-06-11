@@ -105,7 +105,7 @@ Les utilisateurs situés dans la zone voient le contenu du message. En dehors, i
 ### Estimation
 
 - **Durée estimée** : 1 journée  
-- **Complexité** : Moyenne (nécessite la position utilisateur et le traitement côté serveur)
+- **Complexité** : Moyenne (nécessite la position utilisateur via ip et le traitement côté serveur)
 
 
 
