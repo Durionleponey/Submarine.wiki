@@ -85,7 +85,6 @@ Fournir également avant d'implémenter :
 Lors de l’envoi d’un message, l’utilisateur peut :
 - Choisir un lieu (ville ou position GPS)
 - Définir un rayon (en km)
-- Cocher une option pour rendre le message totalement invisible hors zone
 
 Les utilisateurs situés dans la zone voient le contenu du message. En dehors, ils voient soit un message d’information, soit rien (si l’option est activée). Le créateur peut toujours voir son message.
 
