@@ -73,8 +73,42 @@ Fournir également avant d'implémenter :
 ```
 
 ## BRICO Nathan
+## US-P1 – En tant qu’utilisateur, je souhaite envoyer un message visible uniquement dans une zone géographique afin de favoriser les échanges locaux.
 
-✍
+- **Code unique** : US-P1  
+- **Auteur** : Bommer5 (rédigée manuellement)  
+- **Priorité** : Haute  
+- **Valeur pour le client** : Cette fonctionnalité permet de rendre un message visible uniquement à proximité d’un lieu précis, ce qui renforce la pertinence locale des échanges (ex : événement, quartier, campus).
+
+### Description
+
+Lors de l’envoi d’un message, l’utilisateur peut :
+- Choisir un lieu (ville ou position GPS)
+- Définir un rayon (en km)
+- Cocher une option pour rendre le message totalement invisible hors zone
+
+Les utilisateurs situés dans la zone voient le contenu du message. En dehors, ils voient soit un message d’information, soit rien (si l’option est activée). Le créateur peut toujours voir son message.
+
+### Critères d’acceptation
+
+- [ ] Sélection d’un lieu et rayon possible lors de la création
+- [ ] Message visible uniquement dans la zone définie
+- [ ] Message remplacé ou masqué hors zone
+- [ ] Le créateur voit toujours son message
+- [ ] Comportement testé en cas d’erreur ou position inconnue
+
+### Tâches techniques
+
+- Modifier le modèle `Message` pour inclure les champs de géolocalisation (`latitude`, `longitude`, `radius`, `isHiddenOutside`)
+- Adapter les requêtes GraphQL pour filtrer les messages en fonction de la position de l’utilisateur
+- Gérer l’affichage conditionnel dans le composant de message côté frontend
+
+### Estimation
+
+- **Durée estimée** : 1 journée  
+- **Complexité** : Moyenne (nécessite la position utilisateur et le traitement côté serveur)
+
+
 
 ## CLAREMBEAUX Robin
 
