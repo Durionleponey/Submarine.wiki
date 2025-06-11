@@ -4,8 +4,8 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Brico | Bommer5 | [Lien US] | [[Lien US]](https://github.com/Durionleponey/Submarine/commit/37cd7620418793ca818e25e2e86f592fe8cdbc55)
-Clarembaux | Durionleponey | [Lien US] | [[Lien US]](https://github.com/Durionleponey/Submarine) 
+Brico | Bommer5 | [Lien US](https://github.com/Durionleponey/Submarine/wiki/Epic-Us-Backlog) | [Lien US](https://github.com/Durionleponey/Submarine/commit/37cd7620418793ca818e25e2e86f592fe8cdbc55)
+Clarembaux | Durionleponey | [Lien US](https://github.com/Durionleponey/Submarine/wiki/Epic-Us-Backlog) | [Lien US](https://github.com/Durionleponey/Submarine) 
 Henrard | Salfahin | [Lien US] | [Lien US] 
 Willems | jwillems202415 | [Lien US] | [Lien US] 
 
