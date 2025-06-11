@@ -18,7 +18,7 @@ Exemple de structure :
   "password": "123456",
   "timestamp": "2025-06-10T12:45:00Z",
 }
-
+```
 ## 2. Enregistrement de données
 Les données sont automatiquement envoyées à Firebase depuis le projet d’électronique.
 
