@@ -48,3 +48,19 @@
 
 * CNIL, *RGPD : Les grands principes*, 2024, CNIL, https://www.cnil.fr/fr/rgpd-les-grands-principes  
   Consulté le 18 avril 2025 (intégré dans l’analyse légale du wiki)
+
+
+# Utilisation de l'intelligence artificielle
+
+Dans le cadre de ce projet, nous avons fait usage de l'intelligence artificielle (IA), notamment ChatGPT (OpenAI), pour nous assister dans plusieurs aspects de notre travail :
+
+- Rédaction structurée et reformulation de textes (wiki, bilans, sécurité, etc.)
+- Reformulation claire des idées collectées lors des réunions
+- Aide à la documentation technique (exemples, explications sur les frameworks, pratiques de sécurité, etc.)
+- Génération de contenus Markdown et supports visuels (schémas simplifiés)
+- Relecture et normalisation du contenu pour respecter les consignes pédagogiques
+
+L'IA a été utilisée comme **outil d’assistance**, mais toutes les décisions techniques, les contenus, les choix d’architecture, le développement, les tests et la réflexion sur les contenus pédagogiques ont été faits **par les membres du groupe**.
+
+Nous restons responsables de l’exactitude, de la cohérence et de la qualité finale du travail présenté.
+
