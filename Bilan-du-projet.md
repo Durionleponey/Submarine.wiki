@@ -19,7 +19,7 @@ Les issues associées sont présentes dans notre repo GitHub pour chaque tâche 
 
 # 2. Points forts du projet
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
+
 
 ## Global 
 
