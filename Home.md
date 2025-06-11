@@ -14,7 +14,7 @@ Willems | jwillems202415 | [Lien US] | [Lien US]
 
 [Résumé du projet : Création d'une application de messagerie instantanée axée sur la protection de la vie privée. Inspirée de WhatsApp, elle offrira des fonctionnalités avancées telles que des messages éphémères, possibilité de définir un temps après lequel un message disparaît automatiquement, message lisibles uniquement dans une zone géographique spécifique, un bouton de suppression d'urgence la possibilité d’envoyer des messages qui disparaissent immédiatement après la lecture. Destinée aux utilisateurs recherchant une communication sécurisée et confidentielle.
 
-(Des maquettes principales sont présentées plus bas pour illustrer l’interface prévue.)
+(Des maquettes principales sont présentées [ici](https://github.com/Durionleponey/Submarine/wiki/Analyse-des-besoins#description-du-client) pour illustrer l’interface prévue.)
 
 ## Technologies choisies
 
