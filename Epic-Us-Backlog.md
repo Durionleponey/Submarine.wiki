@@ -93,7 +93,7 @@ Les utilisateurs situés dans la zone voient le contenu du message. En dehors, i
 
 - [ ] Sélection d’un lieu et rayon possible lors de la création
 - [ ] Message visible uniquement dans la zone définie
-- [ ] Message remplacé ou masqué hors zone
+- [ ] Message remplacé hors zone
 - [ ] Le créateur voit toujours son message
 - [ ] Comportement testé en cas d’erreur ou position inconnue
 
