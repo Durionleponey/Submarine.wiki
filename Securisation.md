@@ -72,7 +72,7 @@ _(À insérer ici ou en image sur le wiki — représentant les échanges : clie
 - Base de données isolée dans un réseau Docker privé (`db_net`).  
 - Pas de données de production exposées sur l’extérieur.  
 - Pas de mot de passe en clair : usage de `bcrypt`.  
-- Librairies et dépendances régulièrement mises à jour via `npm audit` / `yarn audit`.
+
 
 ---
 
