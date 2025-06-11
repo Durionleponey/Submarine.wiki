@@ -98,7 +98,7 @@ Les utilisateurs situés dans la zone voient le contenu du message. En dehors, i
 
 ### Tâches techniques
 
-- Modifier le modèle `Message` pour inclure les champs de géolocalisation (`latitude`, `longitude`, `radius`, `isHiddenOutside`)
+- Modifier le modèle `Message` pour inclure les champs de géolocalisation (`latitude`, `longitude`, `radius`)
 - Adapter les requêtes GraphQL pour filtrer les messages en fonction de la position de l’utilisateur
 - Gérer l’affichage conditionnel dans le composant de message côté frontend
 
