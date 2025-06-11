@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Brico | Bommer5 | [Lien US] | [Lien US] 
+Brico | Bommer5 | [Lien US] | [[Lien US]] (https://github.com/Durionleponey/Submarine/commit/37cd7620418793ca818e25e2e86f592fe8cdbc55)
 Clarembaux | Durionleponey | Création d'une application de messagerie instantanée hors restriction de géolocalisation & mise en production | [[Lien US]](https://github.com/Durionleponey/Submarine) 
 Henrard | Salfahin | [Lien US] | [Lien US] 
 Willems | jwillems202415 | [Lien US] | [Lien US] 
