@@ -55,7 +55,7 @@ ASPECTS LEGAUX
 
 - **Surveillance** : Consultation régulière des logs Nginx, Fail2Ban, GraphQL, etc.  
 - **Maintenance** : Les mises à jour de sécurité sont faites manuellement toutes les semaines.  
-- **Responsable** : L’un des membres du groupe (Robin) suit les alertes sur les vulnérabilités connues des paquets utilisés.  
+- **Responsable** : L’un des membres du groupe suit les alertes sur les vulnérabilités connues des paquets utilisés.  
 - **Interprétation** : Aucune alerte critique détectée à ce jour.
 
 ### 1.5 Diagramme de flux de données
