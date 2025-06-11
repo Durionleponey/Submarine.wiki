@@ -94,7 +94,9 @@ _(À insérer ici ou en image sur le wiki — représentant les échanges : clie
 
 ### 4.2 Mise en œuvre de ces contraintes
 
-- Aucun cookie tiers.  
+
+- L’application utilise des **cookies** pour la gestion de session (authentification, token, etc.).
+- Aucun cookie tiers n’est utilisé (pas de tracking ou publicité). 
 - Données stockées localement sans transfert externe.  
 - Utilisation uniquement des données strictement nécessaires (pas d’email, pas de téléphone).  
 - Consentement implicite à l’utilisation du service (à améliorer via un bandeau d'information RGPD).
