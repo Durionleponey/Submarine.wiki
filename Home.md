@@ -79,5 +79,11 @@ Willems | jwillems202415 | [Lien US] | [Lien US]
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
+- [Site du projet](https://url_to_fill)
+- [Outil de gestion de tâches (ex: Trello/Jira)](https://url_to_fill)
+- [Suivi du temps (ex: Clockify)](https://url_to_fill)
+- [Fichier de suivi d’avancement (ex: Google Sheets)](https://url_to_fill)
+- [Documentation de l’API (ex: Postman, Swagger)](https://url_to_fill)
+- [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
 
