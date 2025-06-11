@@ -45,7 +45,7 @@ Sous cet EPIC tombe toute fonctionnalité concernant le service de messagerie.
 
 Objectif : Assurer la confidentialité via des fonctionnalités de destruction automatique ou manuelle.
 
-Cet EPIC regroupe toute fonctionnalité ❓️
+Cet EPIC regroupe toute fonctionnalité liée à la confidentialité des échanges
 
 - EPIC 4 : UX et UI
 
