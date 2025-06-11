@@ -38,4 +38,3 @@ Il n'y a aucune manipulation manuelle : tout est fait automatiquement lors de la
 
 ## 3. Récupération de données
 via ce [lien](https://console.firebase.google.com/u/0/project/electronique-4d008/database/electronique-4d008-default-rtdb/data/~2F)
-## 4. Infos utiles pour comprendre le travail effectué et l'utilisation de Firebase au sein de votre projet
