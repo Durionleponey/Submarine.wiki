@@ -19,61 +19,104 @@ ASPECTS LEGAUX
 + Le wiki présente ce qui a été mis en place, ou aurait dû être mis en place, pour respecter le prescrit légal (traitement des données, backup, …)
 
 ```
-# 1. Analyse de la sécurité
+## 1. Analyse de la sécurité
 
-## 1.1 Biens à protéger
+### 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+- **Le code** : il contient la logique métier, les clés API et les informations sensibles liées à l’authentification. → Confidentialité & intégrité.
+- **La base de données** : elle contient des données utilisateurs. Il faut la protéger contre les pertes, les fuites et les modifications malveillantes. → Confidentialité, intégrité & disponibilité.
+- **Le serveur (VPS)** : il héberge les services essentiels. Une compromission mettrait en péril l’ensemble de l’infrastructure. → Disponibilité, intégrité, confidentialité.
 
-## 1.2 Risques
+### 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+| Élément        | Menace                                | Probabilité | Impact | Risque         |
+|----------------|----------------------------------------|--------------|--------|----------------|
+| Code           | Faille XSS ou injection GraphQL        | Moyenne      | Élevé  | Élevé          |
+| Base de données| Accès non autorisé ou perte de données | Moyenne      | Élevé  | Élevé          |
+| Serveur        | Ports ouverts ou mises à jour absentes | Faible       | Élevé  | Moyen          |
 
-Classez ces menaces en fonction du risque.]
+### 1.3 Contre-mesures
 
-## 1.3 Contre-mesures
+- **XSS / Injection**  
+  → Validation côté frontend + backend des entrées utilisateur.  
+  → Utilisation de types forts via GraphQL (implémentée).
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+- **Base de données**  
+  → Accès uniquement depuis le backend (réseau isolé `db_net`)  
+  → Mots de passe stockés en hash (implémenté avec bcrypt).  
+  → Backup local automatisé (non encore en place).
 
-## 1.4 Suivi de la sécurisation
+- **Serveur (VPS)**  
+  → Accès SSH restreint par fail2ban.  
+  → Services exposés uniquement sur les ports nécessaires (80/443).  
+  → Certificats SSL via Let’s Encrypt (renouvellement automatique activé).
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+### 1.4 Suivi de la sécurisation
 
-## 1.5 Diagramme de flux de données
+- **Surveillance** : Consultation régulière des logs Nginx, Fail2Ban, GraphQL, etc.  
+- **Maintenance** : Les mises à jour de sécurité sont faites manuellement toutes les semaines.  
+- **Responsable** : L’un des membres du groupe (Robin) suit les alertes sur les vulnérabilités connues des paquets utilisés.  
+- **Interprétation** : Aucune alerte critique détectée à ce jour.
 
+### 1.5 Diagramme de flux de données
 
-# 2. Sécurisation
+_(À insérer ici ou en image sur le wiki — représentant les échanges : client ⇄ Nginx ⇄ API ⇄ DB)_
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+---
 
-# 3. Validation de la sécurité
+## 2. Sécurisation
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+- HTTPS en place via Let’s Encrypt.  
+- Ports restreints au strict minimum.  
+- Configuration Fail2ban pour SSH.  
+- Base de données isolée dans un réseau Docker privé (`db_net`).  
+- Pas de données de production exposées sur l’extérieur.  
+- Pas de mot de passe en clair : usage de `bcrypt`.  
+- Librairies et dépendances régulièrement mises à jour via `npm audit` / `yarn audit`.
 
-# 4. Cadre légal
+---
 
-## 4.1 Contraintes légales
+## 3. Validation de la sécurité
 
-[Présentation des contraintes légales s'appliquant à votre application]
+- Tests manuels via Burp Suite pour détecter des injections et comportements suspects.  
+- Postman utilisé pour tester des cas limites et vérifier les erreurs HTTP.  
+- Aucune faille critique identifiée durant nos tests internes.  
+- Certains headers de sécurité sont encore absents (ex. `Content-Security-Policy`), à améliorer.
 
-## 4.2 Mise en oeuvre de ces contraintes
+---
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+## 4. Cadre légal
 
-# 5. Bilan et Limites
+### 4.1 Contraintes légales
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+- Respect du **RGPD** : traitement des données personnelles (localisation, identifiants, etc.).
+- Obligation d’informer les utilisateurs sur la finalité des données collectées.
 
+### 4.2 Mise en œuvre de ces contraintes
 
+- Aucun cookie tiers.  
+- Données stockées localement sans transfert externe.  
+- Utilisation uniquement des données strictement nécessaires (pas d’email, pas de téléphone).  
+- Consentement implicite à l’utilisation du service (à améliorer via un bandeau d'information RGPD).
 
+---
 
+## 5. Bilan et limites
 
+- **Points positifs** :
+  - Bonne séparation des services via Docker.
+  - Ports sécurisés, services à jour.
+  - Pas de mot de passe stocké en clair.
+
+- **Limites** :
+  - Absence de tests de sécurité automatisés.
+  - Pas de backup automatisé à distance.
+  - Headers de sécurité partiellement configurés.
+
+- **Améliorations à envisager** :
+  - Ajouter un système de monitoring automatisé.
+  - Mettre en place des backups distants et chiffrés.
+  - Ajouter une politique de sécurité HTTP plus stricte.
 
 
 
